@@ -1,5 +1,5 @@
 // Shoreline service worker. The build stamps a version on the shell cache so each deploy gets a fresh shell cache.
-const SHELL='shoreline-shell-a301b99c97',TILES='shoreline-tiles',DATA='shoreline-data',MAX_TILES=160
+const SHELL='shoreline-shell-b2c1318950',TILES='shoreline-tiles',DATA='shoreline-data',MAX_TILES=160
 const CORE=['./','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png']
 
 self.addEventListener('install',e=>{
