@@ -1,0 +1,422 @@
+{
+ "checked": "2026-12-21",
+ "sizes": {
+  "measure": "Tip of snout to tip of tail",
+  "sources": [
+   {
+    "url": "https://www.gov.il/BlobFolder/legalinfo/fishing_regulations_2025/he/fishing_regulations.pdf",
+    "date": "regulations as amended 2024-06-06"
+   },
+   {
+    "url": "https://www.parks.org.il/article/fish-length/",
+    "date": "2024-12-12, modified 2025-11-17"
+   }
+  ],
+  "rows": [
+   {
+    "species": "white",
+    "latin": "Diplodus sargus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": "gilthead",
+    "latin": "Sparus aurata",
+    "water": "med",
+    "min_cm": 15,
+    "confirmed": "official"
+   },
+   {
+    "species": "marmir",
+    "latin": "Lithognathus mormyrus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": "saddle",
+    "latin": "Oblada melanura",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": "zebra",
+    "latin": "Diplodus cervinus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": "mullet",
+    "latin": "Mugil cephalus, Chelon and Liza spp.",
+    "water": "med",
+    "min_cm": 20,
+    "confirmed": "official"
+   },
+   {
+    "species": "cuda",
+    "latin": "Sphyraena sphyraena, S. chrysotaenia",
+    "water": "med",
+    "min_cm": 20,
+    "confirmed": "official"
+   },
+   {
+    "species": "lmullet",
+    "latin": "Mugil cephalus",
+    "water": "kinneret",
+    "min_cm": 45,
+    "confirmed": "official"
+   },
+   {
+    "species": "galilee",
+    "latin": "Sarotherodon galilaeus",
+    "water": "kinneret",
+    "min_cm": 22,
+    "confirmed": "official"
+   },
+   {
+    "species": "aureus",
+    "latin": "Oreochromis aureus",
+    "water": "kinneret",
+    "min_cm": 20,
+    "confirmed": "official"
+   },
+   {
+    "species": "himri",
+    "latin": "Carasobarbus canis (listed as Tor canis)",
+    "water": "kinneret",
+    "min_cm": 30,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Pagellus erythrinus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Boops boops",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Diplodus annularis",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Mullus barbatus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Mullus surmuletus",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Upeneus moluccensis",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Trachurus spp.",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Alepes djedaba",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Sardinella aurita",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Sardinella maderensis",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Dussumieria",
+    "water": "med",
+    "min_cm": 11,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Pagrus spp.",
+    "water": "med",
+    "min_cm": 15,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Dentex gibbosus",
+    "water": "med",
+    "min_cm": 15,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Polyprion americanus",
+    "water": "med",
+    "min_cm": 30,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Scomberomorus commerson",
+    "water": "med",
+    "min_cm": 30,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Epinephelus marginatus",
+    "water": "med",
+    "min_cm": 40,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Epinephelus aeneus",
+    "water": "med",
+    "min_cm": 40,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Mycteroperca rubra",
+    "water": "med",
+    "min_cm": 40,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Argyrosomus regius",
+    "water": "med",
+    "min_cm": 40,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Thunnus thynnus",
+    "water": "med",
+    "min_cm": 70,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Mirogrex terraesanctae",
+    "water": "kinneret",
+    "min_cm": 12,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Tristramella simonis",
+    "water": "kinneret",
+    "min_cm": 18,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Luciobarbus longiceps",
+    "water": "kinneret",
+    "min_cm": 30,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Capoeta damascina",
+    "water": "kinneret",
+    "min_cm": 30,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Hypophthalmichthys molitrix",
+    "water": "kinneret",
+    "min_cm": 80,
+    "confirmed": "official"
+   },
+   {
+    "species": null,
+    "latin": "Merluccius merluccius",
+    "water": "med",
+    "min_cm": 16,
+    "confirmed": "conflicting",
+    "note": "Regulations 16 cm (read directly), INPA table 15 cm. The regulations are used."
+   },
+   {
+    "species": null,
+    "latin": "Solea vulgaris",
+    "water": "med",
+    "min_cm": 16,
+    "confirmed": "conflicting",
+    "note": "Regulations 16 cm (read directly), INPA table 15 cm. The regulations are used."
+   },
+   {
+    "species": null,
+    "latin": "Saurida undosquamis",
+    "water": "med",
+    "min_cm": 16,
+    "confirmed": "conflicting",
+    "note": "Regulations 16 cm (read directly), INPA table 15 cm. The regulations are used."
+   },
+   {
+    "species": null,
+    "latin": "Chelon ramada (Liza ramada)",
+    "water": "kinneret",
+    "min_cm": 45,
+    "confirmed": "official",
+    "note": "In the regulations; blank in the INPA table."
+   }
+  ],
+  "not_in_table": [
+   "bass",
+   "two",
+   "whiting",
+   "pomp",
+   "runner",
+   "blue",
+   "amber",
+   "loligo",
+   "carp",
+   "red",
+   "cat"
+  ],
+  "not_in_table_note": "No minimum length is listed for these in either table."
+ },
+ "licence": {
+  "he": "חכה מהחוף בלי עזרים: לא צריך רישיון",
+  "detail": "Rod from shore without aids needs no licence. A drone, kite, balloon, battery or electric motor does. Boat fishing and spearfishing need a personal licence.",
+  "source": "https://www.parks.org.il/article/mediterranean-sea-fishing-regulations/",
+  "date": "2025-03-12",
+  "confirmed": "official"
+ },
+ "bag": {
+  "he": "עד 5 ק״ג או 2 דגים גדולים ביום",
+  "detail": "Lionfish (Pterois miles) has no limit.",
+  "source": "https://www.parks.org.il/article/mediterranean-sea-fishing-regulations/",
+  "date": "2025-03-12",
+  "confirmed": "official"
+ },
+ "protected": {
+  "he": [
+   "כל הכרישים והבטאים",
+   "דקר אלכסנדרוני",
+   "צבי ים",
+   "יונקים ימיים",
+   "כפן גושמני"
+  ],
+  "latin": [
+   "Selachii and Batoidea",
+   "Epinephelus costae (E. alexandrinus)",
+   "Cheloniidae",
+   "Cetacea and seals",
+   "Scyllarides latus"
+  ],
+  "kinneret": [
+   "Oxynoemacheilus insignis",
+   "Potomida littoralis",
+   "Unio terminalis"
+  ],
+  "note": "INPA calls its own list partial. Luciobarbus longiceps is protected everywhere except the Kinneret.",
+  "source": "https://www.parks.org.il/article/fish-tk/",
+  "date": "2024-06",
+  "confirmed": "official"
+ },
+ "seasons": [
+  {
+   "id": "med-breeding",
+   "water": "med",
+   "start": "2026-05-01",
+   "end": "2026-06-30",
+   "he": "עונת הרבייה בים התיכון",
+   "detail": "Rod from shore stays allowed without aids. Depth limits of 20 m (May) and 30 m (June) are for rods from a boat. These species may not be kept by any method.",
+   "banned_species": [
+    "saddle",
+    "marmir",
+    "zebra"
+   ],
+   "banned_latin": [
+    "Pagrus caeruleostictus",
+    "Epinephelus marginatus",
+    "Epinephelus aeneus",
+    "Mycteroperca rubra",
+    "Oblada melanura",
+    "Lithognathus mormyrus",
+    "Diplodus cervinus",
+    "Argyrosomus regius",
+    "Sciaena umbra",
+    "Umbrina cirrosa"
+   ],
+   "source": "https://www.parks.org.il/article/הגבלות-הדיג-בעונות-הרבייה-והגיוס-בים-ה/",
+   "date": "2026-03-18",
+   "confirmed": "official",
+   "note": "2027 dates were not found; INPA announced 2026 in February."
+  },
+  {
+   "id": "kinneret-nesting",
+   "water": "kinneret",
+   "start": "2026-04-26",
+   "end": "2026-07-15",
+   "he": "עונת הקינון בכנרת",
+   "zones": [
+    "batiha-nesting",
+    "migdal-nesting",
+    "kinneret-100m"
+   ],
+   "source": "https://www.parks.org.il/article/הגבלות-הדיג-בעונת-הקינון-והרבייה-של-דג/",
+   "date": "2026",
+   "confirmed": "official",
+   "detail": "Two zones are closed to all fishing, a single rod included. The 100 m rule is for rods from a boat; a plain rod from shore is allowed elsewhere. This is our reading of the INPA and Ministry texts.",
+   "note": "2027 dates were not found."
+  }
+ ],
+ "beaches": {
+  "he": "אסור לדוג בחוף רחצה מוכרז",
+  "detail": "Bathing order, section 27. It names no hours or distance. Beaches are not drawn as zones.",
+  "source": "https://www.gov.il/BlobFolder/guide/bathing-sites/he/home_main_yam_doc_yam2026-order.pdf",
+  "date": "2026",
+  "confirmed": "official"
+ },
+ "not_drawn": [
+  "No fishing in Haifa harbour inside the breakwaters or from on top of them, nor in Jaffa harbour inside the sea wall, the adjacent rocks to its north, or from on top of them, without a special permit (Fishing Regulations 8). The text has no coordinates.",
+  "Eilat: INPA allows boat rods only beyond 300 m from shore.",
+  "Trawling and net zones: they do not affect rod anglers.",
+  "Poleg, Jaffa and Atlit marine reserves: INPA lists them as approved, not yet as existing reserves.",
+  "Declared bathing beaches.",
+  "Military closures."
+ ],
+ "hotlines": {
+  "fisheries": "*6016",
+  "parks": "*3639"
+ }
+}
