@@ -1,0 +1,1 @@
+export{t as FISH,n as fishBy}from"./species-DH0gH8Th.js";
