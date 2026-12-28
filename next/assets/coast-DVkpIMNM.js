@@ -1,0 +1,1 @@
+export{t as corners,n as lineOf,r as markerOf,i as shoreOf}from"./coast-BeMoCYiE.js";
