@@ -1,0 +1,1 @@
+var e=`© OpenStreetMap contributors, רשות הטבע והגנים`,t;function n(){return t??=fetch(new URL(`rules/zones.json`,document.baseURI)).then(e=>{if(!e.ok)throw Error(`rule zones: ${e.status}`);return e.json()}).catch(e=>{throw t=void 0,e})}function r(e,t){return!e.months||e.months.includes(t)}export{n,e as r,r as t};
