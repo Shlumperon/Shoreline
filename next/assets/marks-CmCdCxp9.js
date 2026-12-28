@@ -1,1 +1,0 @@
-export{t as arrange,n as colourOf,r as lit,i as marks,a as onMap,o as ring}from"./marks-DnSJAObG.js";

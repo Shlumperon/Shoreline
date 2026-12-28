@@ -1,1 +1,0 @@
-export{t as api}from"./api-demo-2TG1wsy8.js";
