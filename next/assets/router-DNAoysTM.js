@@ -1,0 +1,1 @@
+export{a as go}from"./router-Dkvn4T9d.js";

@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./api-demo-CdHzWYL_.js","./api-demo-BvCTYHHt.js","./species-ZL2L5T2G.js","./regions-sGcFQba2.js","./errors-CXs_4-gU.js","./talk-nfk0w-ts.js","./store-D2cCMfmi.js","./preload-helper-zXA_Xm6D.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper-zXA_Xm6D.js";var t=(await e(async()=>{let{api:e}=await import(`./api-demo-CdHzWYL_.js`);return{api:e}},__vite__mapDeps([0,1,2,3,4,5,6,7]),import.meta.url)).api;export{t};
