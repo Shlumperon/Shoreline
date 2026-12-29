@@ -1,1 +1,0 @@
-export{a as go}from"./router-CfTX5cUK.js";

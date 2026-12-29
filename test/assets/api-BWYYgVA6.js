@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./api-supabase-DxjfTDow.js","./api-supabase-Ca8Qstku.js","./errors-CXs_4-gU.js","./kept-zvmnBklq.js","./talk-CwB0MUvc.js","./store-83SpaPqs.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-zXA_Xm6D.js";var t=(await e(async()=>{let{api:e}=await import(`./api-supabase-DxjfTDow.js`);return{api:e}},__vite__mapDeps([0,1,2,3,4,5]),import.meta.url)).api;export{t};
