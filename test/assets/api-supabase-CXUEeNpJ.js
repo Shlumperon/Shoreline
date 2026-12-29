@@ -1,1 +1,0 @@
-export{n as api}from"./api-supabase-Bp_MdrOM.js";
