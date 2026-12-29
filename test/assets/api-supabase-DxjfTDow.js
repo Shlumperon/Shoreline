@@ -1,1 +1,0 @@
-export{n as api}from"./api-supabase-Ca8Qstku.js";
