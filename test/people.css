@@ -1,0 +1,17 @@
+:root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #0b2a3a; background: #f4efe4 }
+body { margin: 0 }
+main { max-width: 34rem; margin: 0 auto; padding: 1.25rem 1rem 3rem }
+h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 .5rem }
+h2 { font-size: 1.05rem; margin: 2rem 0 .25rem }
+p { margin: .25rem 0 1rem }
+label { display: block; font-weight: 600 }
+input { display: block; box-sizing: border-box; width: 100%; min-height: 44px; margin-top: .25rem; padding: 0 .75rem; font: inherit; border: 1px solid #7d929c; border-radius: 8px; background: #fff; color: inherit }
+#now { min-height: 1.5rem; margin: .75rem 0; font-weight: 600 }
+#people { display: grid; gap: .5rem }
+button { min-height: 44px; padding: .5rem .9rem; font: inherit; font-weight: 600; text-align: start; color: #0b2a3a; background: #fff; border: 1px solid #0b2a3a; border-radius: 8px; cursor: pointer }
+button span { display: block; font-weight: 400; font-size: .9rem; color: #3f5a67 }
+button + button { margin-inline-start: .5rem }
+#people button + button { margin: 0 }
+button.risk { color: #8f1d12; border-color: #8f1d12 }
+button:disabled { opacity: .5; cursor: default }
+:focus-visible { outline: 3px solid #c2571a; outline-offset: 2px }

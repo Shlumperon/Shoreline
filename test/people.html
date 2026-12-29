@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ealuqkmrchdipehannbt.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Shoreline test server: pick a person</title>
+<link rel="stylesheet" href="./people.css">
+<script type="module" src="./people.js"></script>
+</head>
+<body>
+<main>
+  <h1>Test server: pick a person</h1>
+  <p>Everyone here is made up. To be two people at once, use a separate browser profile or private window for each.</p>
+  <label>Test key <input id="key" type="password" autocomplete="off" spellcheck="false"></label>
+  <p id="now" role="status"></p>
+  <div id="people"></div>
+  <h2>For whoever is signed in here</h2>
+  <button id="long">Start a running session with 99 fish</button>
+  <button id="guest">Sign out</button>
+  <h2>For everyone</h2>
+  <p>Deletes everything people did on the server and fills in the first data again. Everyone has to sign in again.</p>
+  <button id="reset" class="risk">Reset the data</button>
+</main>
+</body>
+</html>
