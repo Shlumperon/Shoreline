@@ -1,1 +1,0 @@
-function e(e,t){try{t===null?localStorage.removeItem(`shoreline-${e}`):localStorage.setItem(`shoreline-${e}`,JSON.stringify(t))}catch{}}function t(e){try{return JSON.parse(localStorage.getItem(`shoreline-${e}`)??`null`)}catch{return null}}export{t as n,e as t};
