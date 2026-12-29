@@ -1,0 +1,1 @@
+export{n as api}from"./api-supabase-CcdoJIoY.js";
