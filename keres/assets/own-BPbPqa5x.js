@@ -1,0 +1,1 @@
+var e=e=>`shoreline-trial-${e}`;export{e as t};
