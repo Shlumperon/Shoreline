@@ -1,0 +1,1 @@
+import{t as e}from"./own-BPbPqa5x.js";function t(t,n){try{return n===null?localStorage.removeItem(e(t)):localStorage.setItem(e(t),JSON.stringify(n)),!0}catch{return!1}}function n(t){try{return JSON.parse(localStorage.getItem(e(t))??`null`)}catch{return null}}export{n,t};

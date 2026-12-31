@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-20",
+ "minzoom": 8,
+ "maxzoom": 14,
+ "scenes": [
+  "S2C_36SXB_20261220_0_L2A",
+  "S2C_36SXA_20261220_0_L2A",
+  "S2C_36RXV_20261220_0_L2A",
+  "S2C_36RWV_20261220_0_L2A",
+  "S2C_36SXC_20261220_0_L2A",
+  "S2C_36SYB_20261220_0_L2A",
+  "S2C_36SYC_20261220_0_L2A",
+  "S2C_36SYA_20261220_0_L2A"
+ ],
+ "credit": "Contains modified Copernicus Sentinel data 2026"
+}
